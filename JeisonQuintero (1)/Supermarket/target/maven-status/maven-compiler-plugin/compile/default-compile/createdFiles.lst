@@ -1,0 +1,4 @@
+com\supermercadoapp\supermarket\service\SupermercadoService.class
+com\supermercadoapp\supermarket\Supermarket.class
+com\supermercadoapp\supermarket\model\Producto.class
+com\supermercadoapp\supermarket\model\RegistroVenta.class
